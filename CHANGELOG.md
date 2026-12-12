@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.12](https://github.com/OctopusDeploy/deprovision-ephemeral-environment/compare/v1.0.11...v1.0.12) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @actions/core to v3.0.1 ([#98](https://github.com/OctopusDeploy/deprovision-ephemeral-environment/issues/98)) ([42a031f](https://github.com/OctopusDeploy/deprovision-ephemeral-environment/commit/42a031f621da843984a66de20e1ecd59a6d7695b))
+
 ## [1.0.11](https://github.com/OctopusDeploy/deprovision-ephemeral-environment/compare/v1.0.10...v1.0.11) (2026-12-03)
 
 
